@@ -1,2 +1,2 @@
-- 👋 Hi, I’m @VYAS22 (Github) or @Asal_Amdavadi (twitter) (Ahmedabad aka 'Amdavad' is Capital of the state Gujarat, India.)
+- 👋 Hi, I’m @VYAS22 (Github) or @Asal_Amdavadi (twitter)
 - 👀 I’m interested in making music, programming and music information retrieval (MIR).
