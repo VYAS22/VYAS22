@@ -1,2 +1,2 @@
-- 👋 Hi, I’m @VYAS22 (Github) or @Asal_Amdavadi (twitter)
+- 👋 Hi, I’m @VYAS22 (Github)
 - 👀 I’m interested in making music, programming and music information retrieval (MIR).
